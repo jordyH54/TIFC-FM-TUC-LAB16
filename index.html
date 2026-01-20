@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Actividad Bootstrap</title>
+
+    <!-- TAREA 1: Bootstrap CSS por CDN -->
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+
+<body>
+
+    <!--  Contenedor de anchura variable -->
+    <div class="container mt-4">
+
+        <!--Botones con diferentes colores -->
+
+
+        <!-- Botones-->
+        <button type="button" class="btn btn-dark mb-3">Base class</button>
+
+        <div class="btn-group mb-4" role="group" aria-label="Basic example">
+            <button type="button" class="btn btn-primary">Left</button>
+            <button type="button" class="btn btn-success">Middle</button>
+            <button type="button" class="btn btn-danger">Right</button>
+        </div>
+
+        <!-- Alineación de texto -->
+        <h4>Etiquetas</h4>
+
+        <p class="text-start">Etiqueta Izquierda</p>
+        <p class="text-center text-danger">Etiqueta Centrada</p>
+        <p class="text-end">Etiqueta Derecha</p>
+
+        <hr>
+
+
+
+
+        <div class="card" style="width: 18rem;">
+            <h5 class="card-title">Hoja de ruta</h5>
+
+            <img src="imagenes/cesta.jpg" class="card-img-top" alt="cesta">
+            <div class="card-body">
+                <p class="card-text">Frutas</p>
+                <ul class="list-group list-group-flush">
+                    <li class="list-group-item">Manzana</li>
+                    <li class="list-group-item">Naranja</li>
+                    <li class="list-group-item">Plátano</li>
+                </ul>
+                <a href="#" class="btn btn-primary">Go somewhere</a>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
